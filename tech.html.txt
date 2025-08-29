@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Início -->
+    <header>
+        <h1>Tech Solutions</h1>
+        <p>Soluções simples em tecnologia para o seu negócio</p>
+        <a href="#contato" class="botao">Entre em Contato</a>
+    </header>
+
+    <!-- Sobre -->
+    <section id="sobre">
+        <h2>Sobre Nós</h2>
+        <p>A Tech Solutions é uma empresa fictícia criada para ajudar pequenas empresas a crescer usando tecnologia. 
+        Nosso foco é oferecer sistemas simples, práticos e acessíveis.</p>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos">
+        <h2>Nossos Serviços</h2>
+        <ul>
+            <li>Criação de sites</li>
+            <li>Manutenção de sistemas</li>
+            <li>Consultoria em TI</li>
+        </ul>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+        <h2>Contato</h2>
+        <form>
+            <label>Nome:</label>
+            <input type="text" placeholder="Digite seu nome">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Digite seu email">
+
+            <label>Mensagem:</label>
+            <textarea placeholder="Escreva sua mensagem"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2025 Tech Solutions - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
